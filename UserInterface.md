@@ -1,8 +1,6 @@
 # **Main Window**
 OTE’s Main window contains the following information.
 
-<img src="res/mainwindow.png"/>
-
 - [Menu bar](#menu--tool-bar)
 - [Sitemap View](#welcome-view)
 - [Request View](#explorer-view)
@@ -57,4 +55,8 @@ Contains actions that can be performed on the application and the project.
 
 ## **Explorer View**
 
+<img src="res/explorerview.png"/>
+
 ## **Extractor View**
+
+<img src="res/extractorview.png"/>
