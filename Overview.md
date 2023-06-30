@@ -6,3 +6,6 @@ OTE runs on 64 bit machines only, it does not support x32 system and currently a
 
 ## Features
 
+- **Explorer** - For querying individual API endpoints of available templates.
+
+- **Extractor** - For extracting specific data types from template api endpoint results.

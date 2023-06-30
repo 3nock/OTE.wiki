@@ -2,9 +2,8 @@
 OTE’s Main window contains the following information.
 
 - [Menu bar](#menu--tool-bar)
-- [Sitemap View](#welcome-view)
-- [Request View](#explorer-view)
-- [Structure View](#extractor-view)
+- [Explorer View](#explorer-view)
+- [Extractor View](#extractor-view)
 
 ## **Menu & Tool Bar**
 
@@ -51,12 +50,14 @@ Contains actions that can be performed on the application and the project.
 
     - **About Qt** - Information about Qt C++ Framework used to create OTE.
 
-## **Welcome View**
-
 ## **Explorer View**
 
-<img src="res/explorerview.png"/>
+For querying individual API endpoints of available templates.
+
+<center><img src="res/explorerview.png"/></center>
 
 ## **Extractor View**
 
-<img src="res/extractorview.png"/>
+For extracting specific data types from template api endpoint results.
+
+<center><img src="res/extractorview.png"/></center>
