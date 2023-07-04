@@ -34,6 +34,10 @@ Sets the `Accept` header for the network request to specify the content type tha
 
 <center><img src="res/generalconfig.png"></center>
 
+* **Theme**
+
+Configures the general theme of the application, either a light theme or dark theme.
+
 * **Font**
 
 Configures the entire application font type, size and style, simply change the application’s font by using the font dialog.
