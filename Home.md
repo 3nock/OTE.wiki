@@ -6,6 +6,6 @@ This documentation is the main source of documentation for users working with [O
 * [User Interface](UserInterface): OSINT Template Engine's intuitive user interface.
 
 ## Configurations & Usage
-* [API Keys](APIKeys): How to obtain API keys for templates requiring one.
-* [Configuration](Configuration): Configuring the OSINT Template Engine.
-* [Usage](Usage): Using OTE for information gathering.
+* [API Keys](APIKeys): How to obtain API keys for templates.
+* [Configuration](Configurations): Configuring the OSINT Template Engine.
+* [Usage](Usage): Using OSINT Template Engine for information gathering.
